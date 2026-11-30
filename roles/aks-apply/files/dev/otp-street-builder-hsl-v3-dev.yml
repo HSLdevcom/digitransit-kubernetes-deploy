@@ -101,12 +101,15 @@ spec:
               value: >
                 {
                   "KirkkonummiE": {
+                    "type": "gtfs",
                     "url": "https://gtfsdata.blob.core.windows.net/hsl/hsl_flex_test1-gtfs.zip"
                   },
                   "KirkkonummiP": {
+                    "type": "gtfs",
                     "url": "https://gtfsdata.blob.core.windows.net/hsl/hsl_flex_test2-gtfs.zip"
                   },
                   "kalasatama_flex": {
+                    "type": "gtfs",
                     "url": "https://gtfsdata.blob.core.windows.net/hsl/kalasatama-gtfs.zip"
                   }
                 }
