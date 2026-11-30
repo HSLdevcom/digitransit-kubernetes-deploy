@@ -151,10 +151,6 @@ spec:
                   "KoivistonAuto": {
                     "type": "gtfs",
                     "remove": true
-                  },
-                  "Kuopio": {
-                    "type": "gtfs",
-                    "url": "https://tvv.fra1.digitaloceanspaces.com/221.zip"
                   }
                 }
             resources:
