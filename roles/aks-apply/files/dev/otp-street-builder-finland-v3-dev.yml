@@ -53,7 +53,7 @@ kind: CronJob
 metadata:
   name: otp-street-builder-finland-v3
 spec:
-  schedule: "0 1 * * *" # schedule in Finland time
+  schedule: "45 0 * * *" # schedule in Finland time
   timeZone: "Europe/Helsinki"
   successfulJobsHistoryLimit: 4
   failedJobsHistoryLimit: 4
