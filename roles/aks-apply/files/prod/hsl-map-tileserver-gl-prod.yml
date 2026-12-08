@@ -21,7 +21,7 @@ metadata:
     update: auto
     restartDelay: "5"
 spec:
-  # replicas are controlled by the HPA below
+  # replicas are controlled by the HPA
   strategy:
     type: RollingUpdate
     rollingUpdate:
