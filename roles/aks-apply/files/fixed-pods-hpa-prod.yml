@@ -4,13 +4,13 @@
 apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
-  name: hsl-map-server-hpa
+  name: hsl-map-tileserver-gl-hpa
   namespace: default
 spec:
   scaleTargetRef:
     apiVersion: apps/v1
     kind: Deployment
-    name: hsl-map-server
+    name: hsl-map-tileserver-gl
   minReplicas: 3
   maxReplicas: 3
   metrics:
