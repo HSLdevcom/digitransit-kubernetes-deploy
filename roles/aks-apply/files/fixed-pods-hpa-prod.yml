@@ -79,8 +79,8 @@ spec:
     apiVersion: apps/v1
     kind: Deployment
     name: opentripplanner-hsl-v2
-  minReplicas: 30
-  maxReplicas: 60
+  minReplicas: 15
+  maxReplicas: 25
   metrics:
   - type: Resource
     resource:
@@ -182,8 +182,8 @@ spec:
     apiVersion: apps/v1
     kind: Deployment
     name: opentripplanner-waltti-v2
-  minReplicas: 20
-  maxReplicas: 40
+  minReplicas: 12
+  maxReplicas: 22
   metrics:
   - type: Resource
     resource:
@@ -217,7 +217,7 @@ spec:
     kind: Deployment
     name: pelias-api
   minReplicas: 15
-  maxReplicas: 30
+  maxReplicas: 25
   metrics:
   - type: Resource
     resource:
@@ -251,7 +251,7 @@ spec:
     kind: Deployment
     name: pelias-data-container
   minReplicas: 15
-  maxReplicas: 40
+  maxReplicas: 25
   metrics:
   - type: Resource
     resource:
@@ -284,7 +284,7 @@ spec:
     apiVersion: apps/v1
     kind: Deployment
     name: digitransit-ui-hsl-v3
-  minReplicas: 5
+  minReplicas: 2
   maxReplicas: 5
   metrics:
   - type: Resource
@@ -352,7 +352,7 @@ spec:
     apiVersion: apps/v1
     kind: Deployment
     name: digitransit-ui-waltti-v3
-  minReplicas: 3
+  minReplicas: 2
   maxReplicas: 5
   metrics:
   - type: Resource
